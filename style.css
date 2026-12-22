@@ -83,6 +83,9 @@ nav ul a[aria-current="page"] { color: var(--text); }
   color: var(--muted);
 }
 .intro .lede { margin-top: 16px; }
+.intro .lede + .lede { margin-top: 10px; }
+.intro .lede a { color: var(--accent); border-bottom: 1px solid transparent; }
+.intro .lede a:hover { border-color: var(--accent); }
 
 .links {
   display: flex;
