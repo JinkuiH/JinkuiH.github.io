@@ -238,3 +238,20 @@ footer {
   .year-group { grid-template-columns: 1fr; gap: 12px; }
   nav ul { gap: 16px; }
 }
+
+/* 正文里的链接：始终带下划线 */
+.intro .lede a,
+.updates a,
+.page-title p a,
+.pubs a.title {
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.intro .lede a:hover,
+.updates a:hover,
+.page-title p a:hover,
+.pubs a.title:hover {
+  text-decoration-thickness: 2px;
+}
